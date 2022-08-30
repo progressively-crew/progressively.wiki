@@ -1,5 +1,7 @@
 [Home](https://github.com/progressively-crew/progressively/wiki)
 
+## Get started
+
 ## SDKs
 
 - [JavaScript](https://github.com/progressively-crew/progressively/wiki/JavaScript)
