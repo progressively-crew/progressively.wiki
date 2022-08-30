@@ -1,4 +1,4 @@
-[Home](https://github.com/progressively-crew/progressively/wiki/The-pitch)
+[Home](https://github.com/progressively-crew/progressively/wiki)
 
 ## SDKs
 
