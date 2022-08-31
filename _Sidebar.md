@@ -2,6 +2,8 @@
 
 ## Get started
 
+- [Installation](https://github.com/progressively-crew/progressively/wiki/Installation)
+
 ## SDKs
 
 - [JavaScript](https://github.com/progressively-crew/progressively/wiki/JavaScript)
