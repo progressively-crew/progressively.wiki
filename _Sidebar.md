@@ -3,6 +3,10 @@
 ## Get started
 
 - [Installation](https://github.com/progressively-crew/progressively/wiki/Installation)
+- [Create a flag](https://github.com/progressively-crew/progressively/wiki/Create-a-flag)
+- [Rollout](https://github.com/progressively-crew/progressively/wiki/Rollout)
+- [Scheduled rollout](https://github.com/progressively-crew/progressively/wiki/Scheduled-rollout)
+- [Insights](https://github.com/progressively-crew/progressively/wiki/Insights)
 
 ## SDKs
 
