@@ -1,5 +1,13 @@
+In Progressively, when you are finally ready to deploy the feature behind the flag, you have two possibilities to roll it out:
+
+- Using a percentage-based rollout
+- Using strategies
+
+Keep in mind that both of them are complimentary and not exclusive.
+
 ## Percentage rollout
 
+You can adjust the percentage of your audience that is supposed to see the "true" variant of the feature flag. 0% means that nobody will receive the flag variation, and 100% means that everybody will receive the "true" variant.
 
 ![The activation of a feature flag and an adjustment of the rollout percentage to a certain percentage](https://user-images.githubusercontent.com/3874873/187621665-ff67f2c1-3534-4d07-b790-c7cd2f2731bf.gif)
 
