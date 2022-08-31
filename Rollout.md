@@ -9,6 +9,14 @@ Keep in mind that both of them are complimentary and not exclusive.
 
 You can adjust the percentage of your audience that is supposed to see the "true" variant of the feature flag. 0% means that nobody will receive the flag variation, and 100% means that everybody will receive the "true" variant.
 
+To make a percentage rollout, from Progressively root page:
+
+- Select the concerned project
+- Select the concerned environment
+- Select the concerned flag
+- In the "Rollout details" pane, in the "Percentage of the audience", adjust the percentage
+- Make sure the flag is activated in the header, or nobody will receive the flag variation
+
 ![The activation of a feature flag and an adjustment of the rollout percentage to a certain percentage](https://user-images.githubusercontent.com/3874873/187621665-ff67f2c1-3534-4d07-b790-c7cd2f2731bf.gif)
 
 ## Strategies
