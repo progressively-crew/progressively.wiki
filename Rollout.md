@@ -4,3 +4,5 @@
 ![The activation of a feature flag and an adjustment of the rollout percentage to a certain percentage](https://user-images.githubusercontent.com/3874873/187621665-ff67f2c1-3534-4d07-b790-c7cd2f2731bf.gif)
 
 ## Strategies
+
+![Creation of a strategy matching a certain URL pattern, activation of the flag, and reducing the percentage of rollout to 0 to demonstrate the strategy matching](https://user-images.githubusercontent.com/3874873/187633699-54e337c4-0a13-4d75-8b65-8797ae788178.gif)
