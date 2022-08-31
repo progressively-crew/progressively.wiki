@@ -48,11 +48,11 @@ _This might be an apple to orange comparison, so take this with caution, and try
 
 It's also interesting to mention that, when loading feature flagging tools in a webpage, there might be a delay between the moment the application starts, and the moment the user actually sees the flag variation they are supposed to see. This is due to the fact that the feature flagging tools make an HTTP request to resolve the flag from their server, and it can make the application blink on the screen.
 
-Progressively provides SDKs for server side applications using tools like Remix or Nextjs in order to prevent this behaviour and to directly see that good variant to the good user.
+Progressively provides SDKs for server-side applications using tools like Remix or Nextjs in order to prevent this behaviour and to directly see that good variant to the good user.
 
 #### Accessible dashboard
 
-The dashboard of Progressively is accessible for everyone, including people using ATs. Everything in the dashboard should be explicit and clear. This is a commitment. And if something seems weird or is not clear to you, please, create an issue and help us improve the tool.
+We want the dashboard of Progressively to be accessible to as many people as possible. Everything in the dashboard should be explicit and clear. If something seems weird or is not clear to you, please, create an issue and help us improve the tool.
 
 #### Responsible tracking
 
